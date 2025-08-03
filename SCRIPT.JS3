@@ -1,0 +1,26 @@
+// Function demonstrating parameters and return value
+function calculateArea(width, height) {
+  return width * height;
+}
+
+// Scope demonstration
+function scopeExample() {
+  let message = "This is function scope!";
+  console.log(message); // Local variable
+}
+
+scopeExample(); // Will print the message
+// console.log(message); // Uncommenting this will cause an error (out of scope)
+
+// DOM interaction + event listener
+const animateBtn = document.getElementById("animateBtn");
+const box = document.getElementById("animatedBox");
+
+animateBtn.addEventListener("click", () => {
+  // Toggle animation class
+  box.classList.toggle("animate");
+
+  // Log calculated area (example logic)
+  let area = calculateArea(10, 20);
+  console.log("Area is:", area);
+});
